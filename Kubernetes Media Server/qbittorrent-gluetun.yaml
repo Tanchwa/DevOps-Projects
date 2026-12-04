@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: gluetun
-          image: ghcr.io/qdm12/gluetun:v3.40.4
+          image: ghcr.io/qmcgaw/gluetun:v3.41.3
           imagePullPolicy: Always
           securityContext:
             capabilities:
