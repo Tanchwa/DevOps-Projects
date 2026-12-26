@@ -28,10 +28,14 @@ spec:
     spec:
       containers:
         - env:
+            - name: PUID
+              value: "3001"
+            - name: PGID
+              value: "3001"
             - name: TZ
               value: America/New_York
             - name: UMASK
-              value: "022"
+              value: "002"
           image: linuxserver/radarr
           name: radarr
           ports:
