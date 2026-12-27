@@ -27,6 +27,10 @@ spec:
             capabilities:
               add: 
                 - "NET_ADMIN"
+          args:
+            - "update"
+            - "-providers 'private internet access'"
+            - "-enduser"
           env:
             # may be needed to do split tunnels on k8s
             - name: FIREWALL_INPUT_PORTS
