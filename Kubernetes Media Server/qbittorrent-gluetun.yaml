@@ -43,7 +43,7 @@ spec:
             - name: OPENVPN_MSSFIX
               value: "1300"
             - name: DNS_UPSTREAM_RESOLVER_TYPE
-              value: "doh"
+              value: "plain"
             - name: TZ
               value: America/New_York
             - name: VPN_SERVICE_PROVIDER
