@@ -132,5 +132,4 @@ spec:
             value: /
       backendRefs:
         - name: emby
-          port: 8096
-
+          port: 8096-tcp 
