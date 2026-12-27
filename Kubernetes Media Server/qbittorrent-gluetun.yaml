@@ -29,7 +29,8 @@ spec:
                 - "NET_ADMIN"
           args:
             - "update"
-            - "-providers 'private internet access'"
+            - "-providers"
+            - "private internet access"
             - "-enduser"
           env:
             # may be needed to do split tunnels on k8s
